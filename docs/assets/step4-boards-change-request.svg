@@ -1,0 +1,44 @@
+<svg viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="620" fill="#f3f2f1"/>
+  <rect width="900" height="48" fill="#0078d4"/>
+  <text x="20" y="30" font-size="15" fill="#ffffff" font-weight="bold">Azure DevOps</text>
+  <text x="150" y="30" font-size="13" fill="#deecf9">Boards &gt; Work Items &gt; New Change Request</text>
+
+  <rect x="20" y="70" width="860" height="500" rx="4" fill="#ffffff" stroke="#e1dfdd"/>
+  <text x="40" y="100" font-size="18" font-weight="bold" fill="#201f1e">🛡 Change Request 42</text>
+
+  <text x="40" y="140" font-size="12" fill="#605e5c">Title</text>
+  <rect x="40" y="148" width="500" height="32" fill="#ffffff" stroke="#8a8886"/>
+  <text x="50" y="168" font-size="13" fill="#201f1e">Enable MFA policy for admin roles</text>
+
+  <text x="40" y="205" font-size="12" fill="#605e5c">Tenant</text>
+  <rect x="40" y="213" width="180" height="30" fill="#ffffff" stroke="#8a8886"/>
+  <text x="50" y="233" font-size="13" fill="#201f1e">Staging ▾</text>
+
+  <text x="260" y="205" font-size="12" fill="#605e5c">Related DSC resource</text>
+  <rect x="260" y="213" width="280" height="30" fill="#ffffff" stroke="#8a8886"/>
+  <text x="270" y="233" font-size="13" fill="#201f1e">AADConditionalAccessPolicy ▾</text>
+
+  <text x="40" y="270" font-size="12" fill="#605e5c">What's changing</text>
+  <rect x="40" y="278" width="500" height="60" fill="#ffffff" stroke="#8a8886"/>
+  <text x="50" y="298" font-size="12" fill="#201f1e">Turn on the MFA-for-admins Conditional</text>
+  <text x="50" y="315" font-size="12" fill="#201f1e">Access policy (currently report-only).</text>
+
+  <text x="40" y="360" font-size="12" fill="#605e5c">State</text>
+  <rect x="40" y="368" width="160" height="26" rx="12" fill="#fff4ce" stroke="#8a8886"/>
+  <text x="120" y="386" font-size="12" fill="#201f1e" text-anchor="middle">Pending Review</text>
+
+  <!-- development panel -->
+  <rect x="580" y="140" width="260" height="180" fill="#faf9f8" stroke="#e1dfdd"/>
+  <text x="595" y="165" font-size="13" font-weight="bold" fill="#201f1e">Development</text>
+  <text x="595" y="190" font-size="12" fill="#0078d4">+ Add link</text>
+  <rect x="595" y="205" width="230" height="30" fill="#ffffff" stroke="#c8c6c4"/>
+  <text x="605" y="225" font-size="11" fill="#201f1e">🔗 PR 17: change/enable-mfa-policy</text>
+
+  <circle cx="580" cy="205" r="12" fill="#d13438"/>
+  <text x="580" y="210" font-size="13" fill="#ffffff" text-anchor="middle">1</text>
+  <circle cx="200" cy="381" r="12" fill="#d13438"/>
+  <text x="200" y="386" font-size="13" fill="#ffffff" text-anchor="middle">2</text>
+
+  <text x="40" y="560" font-size="12" font-style="italic" fill="#a19f9d">Mock wireframe for illustration — not an exact reproduction of the real Azure DevOps UI.</text>
+</svg>

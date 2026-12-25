@@ -18,10 +18,12 @@ cross-reference exactly what's being replaced with a UI click.
 
 ---
 
-## Prerequisites (one-time, all free tier)
+## Prerequisites (one-time setup)
 
 - Azure DevOps organization (free, Basic plan, up to 5 users) — https://dev.azure.com
-- Azure subscription (free tier covers Key Vault at this volume — negligible cost)
+- Azure subscription for Key Vault. Check the pricing for your region and usage.
+- Confirm that your organization and project allow Classic release pipelines. If creation is disabled, the editor in Step 5 may be unavailable.
+- Check [parallel job capacity](https://learn.microsoft.com/en-us/azure/devops/pipelines/licensing/concurrent-jobs) before scheduling a run. New organizations may need to request a free grant.
 - Global/Conditional Access admin rights on the staging and production M365 tenants
 
 ---
@@ -157,6 +159,5 @@ docs/assets/                      Mock screenshots embedded above (illustrative
 
 ## Cost
 
-Everything above is Azure DevOps Basic (free) + Classic Pipelines (free
-Microsoft-hosted minutes) + Key Vault (fractions of a cent at this volume).
+Budget separately for Basic users beyond the free allowance, hosted pipeline capacity and Key Vault operations. Check your organization’s available minutes under **Organization settings → Pipelines → Parallel jobs**.
 No custom hosting, no Functions, no Static Web App — there's no app to host.
